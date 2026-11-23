@@ -1,7 +1,7 @@
 <div class="journey-container">
+  <h1>Mon Parcours</h1>
   <!-- Bouttons pour mes onglets -->
   <div role="tablist">
-    <h1>Mon Parcours</h1>
     <button onclick="openTab(0)" class="active">Pro</button>
     <button onclick="openTab(1)">Études</button>
     <!-- DIV bouton -->
@@ -9,7 +9,7 @@
 
   <!-- Onglet Parcours professionnel -->
   <div>
-    <div class="tab-content" style="display: none">
+    <div class="tab-content" style="display: block">
       <h2>Parcours Professionnel</h2>
       <article>
         <img
@@ -22,9 +22,33 @@
           <time datetime="2026-05">mai 2026</time>
         </p>
         <p>
-          Pulsign: Solution d'affichage dynamique pour tout type de secteur
+          Pulsign : Solution d'affichage dynamique pour tout type de secteur
           d'activité
         </p>
+        <p class="label">Missions</p>
+        <ul>
+          <li>
+            Développement de modules à partir des données d'un fichier manifest
+          </li>
+          <li>
+            Préparation et maintenance de Raspberry Pi : flashage de cartes SD,
+            optimisation du stockage pour le déploiement d'une nouvelle version
+            de l'application (APK)
+          </li>
+          <li>
+            Synchronisation des murs d'écrans : mise en place d'une diffusion
+            UDP depuis un écran principal, avec NTP conservé en secours
+          </li>
+        </ul>
+
+        <p class="label">Technos</p>
+        <ul class="badges">
+          <li>Flutter</li>
+          <li>Dart</li>
+          <li>Raspberry Pi</li>
+          <li>UDP</li>
+          <li>NTP</li>
+        </ul>
       </article>
       <article>
         <img
@@ -33,31 +57,35 @@
         />
         <h3>Stage - Service Informatique</h3>
         <p>
-          Centre Penitentiaire - Béziers -
+          Centre Pénitentiaire - Béziers -
           <time datetime="2024-01">janvier 2024</time> -
           <time datetime="2024-03">mars 2024</time>
         </p>
-      </article>
-      <article>
-        <img
-          src="https://via.placeholder.com/300x200?text=Placeholder"
-          alt="Placeholder Image"
-        />
-        <h3>Serveur Petit-Dejeuner</h3>
-        <p>
-          Hotel Les Thermes Marins - Saint-Malo
-          <time datetime="2022-07">juillet 2022</time> -
-          <time datetime="2022-08">août 2022</time>
-        </p>
+        <p class="label">Missions</p>
+        <ul>
+          <li>Renouvellement du parc informatique de l'établissement</li>
+          <li>Assistance aux utilisateurs de l'administration pénitentiaire</li>
+          <li>
+            Déploiement de téléphones IP d'urgence dans une nouvelle aile du
+            centre
+          </li>
+          <li>
+            Mise en place du système de badges d'accès de la nouvelle aile
+          </li>
+          <li>
+            Contrôle de la conformité des appareils électroniques des détenus :
+            mise hors réseau ou interdiction de certains appareils
+          </li>
+        </ul>
       </article>
       <!-- DIV contenu onglet parcours pro -->
     </div>
 
     <!-- Onglet Parcours Scolaire -->
-    <div class="tab-content" style="display: block">
+    <div class="tab-content">
       <h2>Parcours Scolaire</h2>
       <article>
-        <h3>TITRE RNCP - Formation Développeur Web et Web Mobile</h3>
+        <h3>Titre professionnel Développeur Web et Web Mobile</h3>
         <p>
           Fondespierre Beweb - Béziers -
           <time datetime="2025-09">septembre 2025</time> -
@@ -88,15 +116,34 @@
             GitLab
           </li>
         </ul>
+        <p class="label">Technos</p>
+        <ul class="badges">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Flutter</li>
+          <li>PHP</li>
+          <li>Symfony</li>
+          <li>Node.js</li>
+          <li>MongoDB</li>
+          <li>MySQL</li>
+          <li>Docker</li>
+          <li>Linux</li>
+          <li>Tailwind</li>
+          <li>BootStrap</li>
+          <li>Materialize</li>
+          <li>Figma</li>
+        </ul>
       </article>
 
       <article>
         <h3>BUT Réseaux et Télécommunications</h3>
         <p>
-          IUT Béziers <time datetime="2022"> 2022</time> -
+          IUT Béziers - <time datetime="2022">2022</time> -
           <time datetime="2024">2024</time> - Parcours Cloud
         </p>
-        <p class="status status--neutral">1ere année validée</p>
+        <p class="status status--neutral">1re année validée</p>
         <p class="label">Ce que j'y ai appris</p>
         <ul>
           <li>
@@ -117,8 +164,10 @@
           <li>Langages de balisage et formats de données : HTML, XML, JSON</li>
           <li>Télécommunications : fibre optique, traitement du signal</li>
           <li>Initiation au cloud computing (parcours Cloud en 2e année)</li>
+          <li>Traitement de données d'une badgeuse NFC</li>
           <li>Gestion de projet</li>
         </ul>
+
       </article>
 
       <article>
@@ -128,10 +177,10 @@
           <!-- Span à remplacer -->
           <span aria-hidden="true">✓</span> Diplôme obtenu
         </p>
+        <p class="label">Spécialités:</p>
         <ul>
-          Spécialités:
-          <li>Numérique et Science de l'Informatique</li>
-          <li>Mathématique</li>
+          <li>Numérique et sciences informatiques</li>
+          <li>Mathématiques</li>
           <li>Anglais Monde Contemporain</li>
         </ul>
       </article>

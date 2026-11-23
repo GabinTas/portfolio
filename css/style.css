@@ -13,7 +13,11 @@ button.active{
     color: white;
 }
 
-
 .tab-content{
     display: none;
+    border: 10px;
+}
+
+.tab-content article{
+    border: 2px solid;
 }
