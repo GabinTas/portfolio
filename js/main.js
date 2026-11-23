@@ -2,7 +2,7 @@
 const routes = {
   404: "/page/404.html",
   "/home": "/page/home.html",
-  "/background": "/page/background.html",
+  "/journey": "/page/journey.html",
   "/project": "/page/project.html",
 };
 
