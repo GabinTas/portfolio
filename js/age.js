@@ -12,4 +12,3 @@ function calculAge(birthday) {
   return year;
 }
 
-console.log(calculAge("2004-03-31"));

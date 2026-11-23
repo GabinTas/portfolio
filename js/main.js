@@ -2,7 +2,6 @@
 const routes = {
   404: "/page/404.html",
   "/home": "/page/home.html",
-  "/about": "/page/about.html",
   "/background": "/page/background.html",
   "/project": "/page/project.html",
 };
@@ -17,6 +16,10 @@ const handleLocation = async () => {
   const route = routes[path] || routes[404];
   const html = await fetch(route).then((data) => data.text());
   document.getElementById("main-page").innerHTML = html;
+  const ageElement = document.getElementById('age');
+  if (ageElement) {
+    ageElement.textContent = calculAge("2004-03-31");
+  }
 };
 
 window.addEventListener("hashchange", handleLocation);
