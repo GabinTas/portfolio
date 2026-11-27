@@ -1,3 +1,153 @@
-<div class="porject-container">
-  <p>project</p>
-</div>
+<!-- pages/project.html : fragment injecté par le routeur (pas de <html>, <head> ni <body>) -->
+<section class="projects-container">
+  <h1>Mes projets</h1>
+
+  <!-- Liste des projets : une carte = un <article> -->
+  <ul class="projects-list">
+
+    <!-- ===== FuelApp ===== -->
+    <li>
+      <article class="project-card">
+        <img src="images/projects/fuelapp.png" alt="Capture d'écran de FuelApp : liste des stations-service d'une ville avec leurs prix" />
+        <ul class="tags">
+          <li class="tag tag--perso">Perso</li>
+        </ul>
+        <h2>FuelApp</h2>
+        <p>
+          Application mobile qui affiche les prix des carburants en France, ville par ville,
+          à partir de l'API officielle du gouvernement. Filtre par type de carburant,
+          tri par prix croissant et gestion des ruptures de stock.
+        </p>
+        <ul class="badges">
+          <li>Flutter</li>
+          <li>Dart</li>
+          <li>API REST</li>
+          <li>http</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/GabinTas/FuelApp" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
+    </li>
+
+    <!-- ===== Netflop (dépôt Nitflex) ===== -->
+    <li>
+      <article class="project-card">
+        <img src="images/projects/netflop.png" alt="Capture d'écran de Netflop : catalogue de films et séries" />
+        <ul class="tags">
+          <li class="tag tag--formation">Formation</li>
+        </ul>
+        <h2>Netflop</h2>
+        <p>
+          Plateforme de films et séries inspirée de Netflix. Le projet a évolué par étapes :
+          page statique en HTML, données chargées depuis des fichiers JSON et XML,
+          puis contenu dynamique récupéré depuis l'API TMDB avec fetch.
+        </p>
+        <ul class="badges">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>JSON / XML</li>
+          <li>API TMDB</li>
+        </ul>
+        <div class="project-links">
+          <!-- Le code est sur la branche TMDB_api : pense à le fusionner dans main -->
+          <a href="https://github.com/GabinTas2/Nitflex/tree/TMDB_api" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
+    </li>
+
+    <!-- ===== Site d'association ===== -->
+    <li>
+      <article class="project-card">
+        <img src="images/projects/association.png" alt="Capture d'écran du site de l'association : page d'accueil" />
+        <ul class="tags">
+          <li class="tag tag--formation">Formation</li>
+        </ul>
+        <h2>Site d'association sportive</h2>
+        <p>
+          Site vitrine multi-pages pour une association : accueil, activités (vélo, kayak,
+          tennis, basket…), actualités et contact.
+        </p>
+        <ul class="badges">
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+        <div class="project-links">
+          <!-- Le code est sur la branche css : pense à le fusionner dans main -->
+          <a href="https://github.com/GabinTas2/association/tree/css" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
+    </li>
+
+    <!-- ===== Eco EAT ===== -->
+    <li>
+      <article class="project-card">
+        <img src="images/projects/ecoeat.png" alt="Capture d'écran d'Eco EAT : page de présentation des menus" />
+        <ul class="tags">
+          <li class="tag tag--formation">Formation</li>
+        </ul>
+        <h2>Eco EAT</h2>
+        <p>
+          Page vitrine d'un service de restauration : présentation des menus,
+          fonctionnement du service et formulaire de contact.
+        </p>
+        <ul class="badges">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Materialize</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/GabinTas2/ecoeat" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
+    </li>
+
+    <!-- ===== Premiers pas en Dart ===== -->
+    <li>
+      <article class="project-card">
+        <img src="images/projects/first-step-flutter.png" alt="Capture d'écran d'un programme Dart en ligne de commande" />
+        <ul class="tags">
+          <li class="tag tag--formation">Formation</li>
+        </ul>
+        <h2>Premiers pas en Dart</h2>
+        <p>
+          Exercices d'apprentissage de Dart avant Flutter : application en ligne de commande,
+          création d'un package réutilisable et tests unitaires.
+        </p>
+        <ul class="badges">
+          <li>Dart</li>
+          <li>CLI</li>
+          <li>Tests</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/GabinTas2/First-Step-Flutter" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
+    </li>
+
+    <!-- ===== lascar (à compléter) =====
+    Je n'ai pas pu déterminer ce que fait cette application (README par défaut,
+    et le dossier lib/ n'est pas sur la branche dev). Décommente et complète si tu veux l'afficher.
+    <li>
+      <article class="project-card">
+        <img src="images/projects/lascar.png" alt="" />
+        <ul class="tags">
+          <li class="tag tag--formation">Formation</li>
+          <li class="tag tag--wip">En cours</li>
+        </ul>
+        <h2>Lascar</h2>
+        <p>Description à écrire.</p>
+        <ul class="badges">
+          <li>Flutter</li>
+          <li>Dart</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/GabinTas2/lascar_FL" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </article>
+    </li>
+    -->
+
+  </ul>
+</section>
