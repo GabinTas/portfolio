@@ -1,51 +1,50 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+/* ---------- Palette "Lin de minuit" ----------
+   #0b1320 nuit | #1f2a44 encre | #f2efe8 lin | #c7b8a6 sable | #b46a55 terracotta
+   Les teintes intermédiaires sont des mélanges (color-mix) de ces 5 couleurs. */
 
 /* ---------- Variables (thème clair) ---------- */
 :root {
-  --bg: #f8fafc;
-  --surface: #ffffff;
-  --surface-2: #f1f5f9;
-  --text: #0f172a;
-  --text-soft: #334155;
-  --muted: #64748b;
-  --border: #e2e8f0;
-  --accent: #0d9488;
-  --accent-hover: #0f766e;
-  --accent-soft: #ccfbf1;
-  --ok: #15803d;
-  --ok-soft: #dcfce7;
+  --c-night: #0b1320;
+  --c-ink: #1f2a44;
+  --c-linen: #f2efe8;
+  --c-sand: #c7b8a6;
+  --c-terracotta: #b46a55;
 
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bg: var(--c-linen);
+  --surface: color-mix(in srgb, var(--c-linen) 40%, #ffffff);
+  --surface-2: color-mix(in srgb, var(--c-sand) 30%, var(--c-linen));
+  --text: var(--c-night); /* nuit sur lin : contraste fort, effet "imprimé" */
+  --heading: var(--c-ink);
+  --text-soft: color-mix(in srgb, var(--c-night) 85%, var(--c-linen));
+  --muted: color-mix(in srgb, var(--c-ink) 65%, var(--c-sand));
+  --border: color-mix(in srgb, var(--c-sand) 60%, var(--c-linen));
+  /* terracotta légèrement assombrie pour rester lisible en texte sur fond clair */
+  --accent: color-mix(in srgb, var(--c-terracotta) 85%, var(--c-night));
+  --accent-hover: var(--c-ink);
+  --accent-soft: color-mix(in srgb, var(--c-terracotta) 18%, var(--c-linen));
+  --on-accent: var(--c-linen); /* texte posé sur un fond terracotta */
+  --ok: var(--accent);
+  --ok-soft: var(--accent-soft);
+
+  /* en-tête et navigation en teintes foncées */
+  --header-bg: color-mix(in srgb, var(--c-ink) 94%, transparent);
+  --header-text: var(--c-linen);
+  --header-muted: var(--c-sand);
+  --header-border: var(--c-night);
+
+  --font-text: "IBM Plex Serif", Georgia, "Times New Roman", serif;
   --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
 
   --radius: 12px;
   --radius-sm: 8px;
-  --shadow: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px rgb(15 23 42 / 0.06);
-  --shadow-hover: 0 2px 4px rgb(15 23 42 / 0.06), 0 12px 32px rgb(15 23 42 / 0.1);
+  --shadow: 0 1px 2px rgb(11 19 32 / 0.04), 0 4px 16px rgb(31 42 68 / 0.07);
+  --shadow-hover: 0 2px 4px rgb(11 19 32 / 0.06), 0 12px 32px rgb(31 42 68 / 0.13);
 
   --content: 960px;
   /* marge latérale qui centre le contenu sans conteneur supplémentaire */
   --gutter: max(1.25rem, calc((100% - var(--content)) / 2));
-}
-
-/* ---------- Thème sombre (suit le réglage du système) ---------- */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0b1120;
-    --surface: #111a2e;
-    --surface-2: #1a2540;
-    --text: #e2e8f0;
-    --text-soft: #cbd5e1;
-    --muted: #94a3b8;
-    --border: #23304d;
-    --accent: #2dd4bf;
-    --accent-hover: #5eead4;
-    --accent-soft: rgb(45 212 191 / 0.12);
-    --ok: #4ade80;
-    --ok-soft: rgb(74 222 128 / 0.12);
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
-    --shadow-hover: 0 8px 28px rgb(0 0 0 / 0.45);
-  }
 }
 
 /* ---------- Reset ---------- */
@@ -67,7 +66,7 @@ body {
   flex-direction: column;
   background: var(--bg);
   color: var(--text);
-  font-family: var(--font-sans);
+  font-family: var(--font-text);
   font-size: 1rem;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -100,7 +99,7 @@ button {
 
 ::selection {
   background: var(--accent);
-  color: var(--bg);
+  color: var(--on-accent);
 }
 
 /* ---------- Typographie ---------- */
@@ -110,7 +109,7 @@ h3,
 h4 {
   line-height: 1.2;
   letter-spacing: -0.02em;
-  color: var(--text);
+  color: var(--heading);
 }
 
 h1 {
@@ -146,10 +145,10 @@ body > header {
   justify-content: space-between;
   gap: 0.75rem 2rem;
   padding: 1rem var(--gutter);
-  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  background: var(--header-bg);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid var(--header-border);
 }
 
 
@@ -157,7 +156,7 @@ body > header > a {
   font-family: var(--font-mono);
   font-weight: 600;
   font-size: 1.05rem;
-  color: var(--text);
+  color: var(--header-text);
 }
 
 .menu ul {
@@ -170,7 +169,7 @@ body > header > a {
   position: relative;
   font-size: 0.95rem;
   font-weight: 500;
-  color: var(--muted);
+  color: var(--header-muted);
   transition: color 0.2s;
 }
 
@@ -181,14 +180,14 @@ body > header > a {
   right: 0;
   bottom: -4px;
   height: 2px;
-  background: var(--accent);
+  background: var(--c-terracotta); /* terracotta pure, bien visible sur l'encre */
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.25s ease;
 }
 
 .menu a:hover {
-  color: var(--text);
+  color: var(--header-text);
 }
 
 .menu a:hover::after {
@@ -344,7 +343,7 @@ main > section {
   gap: 0.5rem;
   padding: 0.8rem 1.4rem;
   font-weight: 600;
-  color: #fff;
+  color: var(--on-accent);
   background: var(--accent);
   border-radius: var(--radius-sm);
   transition: background 0.2s, transform 0.2s;
@@ -358,12 +357,6 @@ main > section {
 .home-container > a[download]:hover {
   background: var(--accent-hover);
   transform: translateY(-2px);
-}
-
-@media (prefers-color-scheme: dark) {
-  .home-container > a[download] {
-    color: var(--bg);
-  }
 }
 
 /* =========================================================
@@ -633,24 +626,14 @@ main > section {
 }
 
 .tag--formation {
-  color: #7c3aed;
-  background: #ede9fe;
+  color: var(--c-linen);
+  background: var(--c-ink);
 }
 
 .tag--wip {
-  color: #b45309;
-  background: #fef3c7;
-}
-
-@media (prefers-color-scheme: dark) {
-  .tag--formation {
-    color: #c4b5fd;
-    background: rgb(167 139 250 / 0.12);
-  }
-  .tag--wip {
-    color: #fcd34d;
-    background: rgb(252 211 77 / 0.12);
-  }
+  color: var(--heading);
+  background: var(--surface-2);
+  border: 1px dashed var(--accent);
 }
 
 .project-card > h2 {
@@ -724,7 +707,7 @@ main > section {
 }
 
 .not-found-container a:hover {
-  color: var(--bg);
+  color: var(--on-accent);
   background: var(--accent);
 }
 
