@@ -3,10 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gabin Tas | Développeur web et mobile</title>
+    <meta name="description" content="Portfolio de Gabin Tas, développeur web et web mobile. Découvrez mon parcours et mes projets. ">
+    <title>Gabin Tas | Développeur Web et Web Mobile</title>
+
+    <!-- Open Graph : aperçu affiché quand le lien est partagé (LinkedIn, Discord, WhatsApp...) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Gabin Tas" />
+    <meta property="og:title" content="Gabin Tas | Développeur Web et Web Mobile" />
+    <meta
+      property="og:description"
+      content="Portfolio de Gabin Tas, développeur web et web mobile. Découvrez mon parcours et mes projets."
+    />
+    <!-- À compléter une fois le site en ligne (adresses complètes en https:// obligatoires) :
+    <meta property="og:url" content="https://ADRESSE-DU-SITE/" />
+    <meta property="og:image" content="https://ADRESSE-DU-SITE/assets/apercu.jpg" />
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
+    <a href="#main-page" class="skip">Aller au contenu</a>
     <header>
       <a href="#/home">Gabin Tas</a>
       <nav class="menu">
@@ -17,16 +40,45 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+
+      <!-- From Uiverse.io by Galahhad -->
+      <label class="ui-switch">
+        <input type="checkbox" id="theme-switch" aria-label="Activer le mode sombre" />
+        <span class="slider">
+          <span class="circle"></span>
+        </span>
+      </label>
     </header>
 
-    <main id="main-page"></main>
+    <main id="main-page" tabindex="-1"></main>
 
     <footer id="contact">
+      <h2>Contact</h2>
       <ul class="contact">
-        <li><a href="https://fr.linkedin.com/in/gabin-tas-312582256" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="https://github.com/GabinTas" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li>
-          <a href="mailto:tasgabin117@gmail.com?subject=Contact%20depuis%20votre%20portfolio">tasgabin117@gmail.com</a>
+          <a
+            href="https://fr.linkedin.com/in/gabin-tas-312582256"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn (nouvel Onglet)"
+            >LinkedIn</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://github.com/GabinTas"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Github (nouvel Onglet)"
+            >GitHub</a
+          >
+        </li>
+        <li>
+          <a
+            href="mailto:tasgabin117@gmail.com?subject=Contact%20depuis%20votre%20portfolio"
+            >tasgabin117@gmail.com</a
+
+          >
         </li>
       </ul>
     </footer>

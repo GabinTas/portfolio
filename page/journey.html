@@ -1,21 +1,23 @@
 <section class="journey-container">
   <h1>Mon Parcours</h1>
   <!-- Boutons pour mes onglets -->
-  <div class="tabs">
-    <button onclick="openTab(0)" class="active">Pro</button>
-    <button onclick="openTab(1)">Études</button>
+  <div class="tabs" role="tablist">
+    <button onclick="openTab(0)" class="active" role="tab" aria-selected="true" aria-controls="onglet-pro">Pro</button>
+    <button onclick="openTab(1)" role="tab" aria-selected="false" aria-controls="onglet-etude">Études</button>
   </div>
 
   <!-- Contenu des onglets -->
   <div>
     <!-- Onglet Parcours professionnel -->
-    <section class="tab-content" style="display: block">
+    <section class="tab-content" style="display: block" role="tabpanel" id = "onglet-pro">
       <h2>Parcours Professionnel</h2>
 
       <article>
         <img
-          src="../assets/izydesk.webp"
-          alt="Placeholder Image"
+          src="assets/izydesk.jpg"
+          width="200"
+          height="200"
+          alt="Logo Izydesk"
         />
         <header>
           <h3>Stage - Développeur Front-End Flutter</h3>
@@ -85,7 +87,7 @@
     </section>
 
     <!-- Onglet Parcours Scolaire -->
-    <section class="tab-content">
+    <section class="tab-content" role="tabpanel" id = "onglet-etude">
       <h2>Parcours Scolaire</h2>
 
       <div class="cards-grid">
@@ -116,7 +118,7 @@
           <li>Mise en place d'un environnement de développement</li>
         </ul>
         <details class="voir-plus">
-          <summary><span class="more">Voir plus</span><span class="less">Voir moins</span></summary>
+          <summary><span class="more">Voir plus</span><span class="less">Voir moins</span><span class="visually-hidden"> de compétences</span></summary>
           <ul>
             <li>
               Déploiement avec Docker et sur un serveur configuré dans une VM
@@ -130,7 +132,7 @@
         </details>
 
         <h4 class="label">Technos</h4>
-        <ul class="badges">
+        <ul class="badges" aria-label="Technologies utilisées">
           <li>HTML</li>
           <li>CSS</li>
           <li>JavaScript</li>
@@ -174,7 +176,7 @@
           <li>Bases des réseaux IP et modèle OSI</li>
         </ul>
         <details class="voir-plus">
-          <summary><span class="more">Voir plus</span><span class="less">Voir moins</span></summary>
+          <summary><span class="more">Voir plus</span><span class="less">Voir moins</span><span class="visually-hidden"> de compétences</span></summary>
           <ul>
             <li>
               Analyse de protocoles avec Wireshark : TCP, UDP, HTTP, FTP, DNS...
